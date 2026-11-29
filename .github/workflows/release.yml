@@ -85,10 +85,6 @@ jobs:
           git tag "v${{ steps.v.outputs.version }}"
           git push origin "HEAD:${{ github.ref_name }}" --tags
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: RemoteControl-v${{ steps.v.outputs.version }}
-          path: dist/*.apk
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2

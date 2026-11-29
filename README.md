@@ -94,9 +94,9 @@ Manual wiring (`ConnectionManager`, device list, `ACCESS_NETWORK_STATE`) and the
 `./gradlew :shared:test` runs the pairing/protocol unit tests (pure JVM, no device needed).
 
 ## GitHub Actions
-`.github/workflows/build.yml` builds the debug APK on every push/PR and uploads it as
-an artifact (Actions tab -> run -> Artifacts: `remotecontrol-debug-apk`).
-Push a tag like `v0.1` to also attach the APK to a GitHub Release.
+`.github/workflows/build.yml` runs unit tests and builds the debug APK for CI.
+Download the installable APK from [GitHub Releases](https://github.com/topgun1111/remote/releases).
+To publish one, push a tag such as `v0.1.0` or run **Release** in Actions and select a version bump.
 Debug APKs are signed with the auto-generated debug key, so they sideload directly.
 
 ## Reliability (Session 10a)
